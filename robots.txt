@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+# Block certain pages
+Disallow: /admin/
+Disallow: /private/
+
+# Sitemap location
+Sitemap: https://thedailydose.com/sitemap.xml

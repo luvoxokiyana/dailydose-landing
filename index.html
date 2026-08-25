@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>The Daily Dose · Terminal Scroll</title>
+    <!-- For index.html -->
+    <title>The Daily Dose · Open Knowledge for Everyone</title>
+    <meta name="description"
+        content="Journalism without censorship. Research without paywalls. Knowledge without AI hallucinations." />
+    <meta name="keywords" content="open knowledge, journalism, research, writing, publishing" />
+    <meta name="author" content="The Daily Dose" />
+
+    <!-- Open Graph (for social sharing) -->
+    <meta property="og:title" content="The Daily Dose · Open Knowledge for Everyone" />
+    <meta property="og:description" content="Journalism without censorship. Research without paywalls." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://thedailydose.com/" />
+    <meta property="og:image" content="https://thedailydose.com/images/og-image.jpg" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="The Daily Dose · Open Knowledge for Everyone" />
+    <meta name="twitter:description" content="Journalism without censorship. Research without paywalls." />
+    <meta name="twitter:image" content="https://thedailydose.com/images/og-image.jpg" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/icons/favicon/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/favicon/apple-touch-icon.png">
+
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+    <!-- ===== DARK MODE TOGGLE ===== -->
+    <button class="dark-toggle" id="darkToggle" aria-label="Toggle dark mode">
+        <i class="fas fa-moon"></i>
+    </button>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav id="navbar">
+        <div class="nav-wrapper">
+            <div class="logo"><i class="fas fa-terminal"></i> THE DAILY DOSE</div>
+
+            <!-- Hamburger -->
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <div class="nav-links" id="navLinks">
+                <a href="#" data-section="0" class="active">Home</a>
+                <a href="#" data-section="1">Pillars</a>
+                <a href="#" data-section="2">Story</a>
+                <a href="#" data-section="3">Covenant</a>
+                <a href="#" data-section="4">Join</a>
+            </div>
+
+            <div class="nav-cta" id="navCta">
+                <button class="cta-primary">Join the team <i class="fas fa-arrow-right"></i></button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===== SECTION INDICATOR (desktop) ===== -->
+    <div class="section-indicator" id="sectionIndicator">
+        <div class="dot active" data-index="0"></div>
+        <div class="dot" data-index="1"></div>
+        <div class="dot" data-index="2"></div>
+        <div class="dot" data-index="3"></div>
+        <div class="dot" data-index="4"></div>
+    </div>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero-stage" id="heroStage">
+        <div class="container hero-content" id="heroContent">
+            <!-- dynamically rendered by JS -->
+        </div>
+        <div class="scroll-hint">
+            <i class="fas fa-chevron-down"></i> scroll <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- ===== MOBILE BOTTOM NAV ===== -->
+    <nav class="bottom-nav" id="bottomNav">
+        <button class="bottom-nav-item active" data-index="0">
+            <i class="fas fa-home"></i>
+            <span>Home</span>
+        </button>
+        <button class="bottom-nav-item" data-index="1">
+            <i class="fas fa-layer-group"></i>
+            <span>Pillars</span>
+        </button>
+        <button class="bottom-nav-item" data-index="2">
+            <i class="fas fa-book-open"></i>
+            <span>Story</span>
+        </button>
+        <button class="bottom-nav-item" data-index="3">
+            <i class="fas fa-handshake"></i>
+            <span>Covenant</span>
+        </button>
+        <button class="bottom-nav-item" data-index="4">
+            <i class="fas fa-rocket"></i>
+            <span>Join</span>
+        </button>
+    </nav>
+
+
+
+    <!-- ===== FOOTER ===== -->
+    <footer id="footer">
+        <div class="footer-wrapper">
+            <span class="footer-copy">
+                <i class="fas fa-terminal" style="margin-right: 6px;"></i>
+                &copy; 2026 The Daily Dose — built by humans. For humans.
+            </span>
+            <div class="footer-links">
+                <a href="privacy.html">Privacy</a>
+                <a href="terms.html">Terms</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="footer-social">
+                <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                <a href="https://github.com/LYNX-Technolagy" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== COOKIE POPUP ===== -->
+    <div class="cookie-popup hidden" id="cookiePopup">
+        <div class="cookie-content">
+            <div class="cookie-icon">
+                <i class="fas fa-cookie-bite"></i>
+            </div>
+            <div class="cookie-text">
+                <p>
+                    We use cookies to improve your experience.
+                    By continuing, you agree to our
+                    <a href="privacy.html">Privacy Policy</a>.
+                </p>
+            </div>
+            <div class="cookie-buttons">
+                <button class="cta-primary" id="cookieAccept">
+                    Accept <i class="fas fa-check"></i>
+                </button>
+                <button class="cta-primary cta-secondary" id="cookieDecline">
+                    Decline
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== EXIT-INTENT POPUP ===== -->
+    <div class="exit-popup" id="exitPopup">
+        <div class="exit-content">
+            <button class="exit-close" id="exitClose">&times;</button>
+            <i class="fas fa-heart" style="font-size:2.5rem; color:#3d7a3d; margin-bottom:0.5rem;"></i>
+            <h3>Wait! Don't Leave Yet</h3>
+            <p>Join a community of thinkers sharing ideas right now</p>
+            <button class="cta-primary" style="margin-top:0.8rem; min-width:200px;">
+                Join Free <i class="fas fa-arrow-right"></i>
+            </button>
+            <small style="display:block; margin-top:0.5rem; color:#5a7a5a; font-size:0.7rem;">No spam. Unsubscribe
+                anytime.</small>
+        </div>
+    </div>
+
+
+    <script src="js/cookies.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
